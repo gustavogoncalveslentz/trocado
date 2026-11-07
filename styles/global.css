@@ -25,3 +25,9 @@
   --green-200: #2CB178;
   --danger: #B51919;
 }
+
+body {
+  background-color: var(--gray-400);
+  padding-inline: 142px;
+  padding-block: 48px 228px;
+}
