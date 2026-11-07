@@ -10,8 +10,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header class="site-header">
-    <img class="site-header__logo" src="assets/trocado-logo.svg" alt="Trocado">
+  <header class="cabecalho">
+    <img class="cabecalho__logo" src="assets/trocado-logo.svg" alt="Trocado">
   </header>
+  <main class="telas">
+    <section class="tela tela--esquerda">
+      <section class="saldo" aria-label="Saldo">
+        <p class="saldo__mes">Dezembro</p>
+        <p class="saldo__valor">R$ 0,00</p>
+        <p class="saldo__valor-secundario">R$ 0,00</p>
+        <p class="saldo__descricao">Saldo do mês</p>
+        <p class="saldo__total-mes">R$ 0,00</p>
+      </section>
+      <div class="acoes" aria-label="Ações do saldo">
+        <button class="acoes__botao acoes__botao--despesa" type="button">DESPESA</button>
+        <button class="acoes__botao acoes__botao--receita" type="button">RECEITA</button>
+      </div>
+    </section>
+    <section class="tela tela--direita" aria-label="Tela à direita"></section>
+  </main>
 </body>
 </html>

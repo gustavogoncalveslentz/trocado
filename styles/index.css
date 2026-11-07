@@ -1,17 +1,2 @@
 @import url(global.css);
-
-.site-header {
-  padding: 0;
-}
-
-.site-header__logo {
-  display: block;
-  width: 160px;
-  height: auto;
-}
-
-@media (max-width: 480px) {
-  body {
-    padding-inline: 20px;
-  }
-}
+@import url(main.css);

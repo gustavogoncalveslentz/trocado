@@ -1,0 +1,80 @@
+.telas {
+  display: flex;
+  gap: 20px;
+}
+
+.tela {
+  flex: 1;
+  background-color: var(--white);
+  border: 1px solid var(--gray-300);
+  border-radius: 8px;
+}
+
+.cabecalho {
+  margin-bottom: 25px;
+}
+
+.cabecalho__logo {
+  display: block;
+  width: 160px;
+  height: auto;
+}
+
+.saldo {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.saldo__mes {
+  margin-bottom: 8px;
+  color: var(--gray-200);
+  font: var(--subheading);
+}
+
+.saldo__valor {
+  color: var(--green-100);
+  font: 700 40px/48px var(--font-family);
+}
+
+.saldo__valor-secundario {
+  margin-top: 12px;
+  color: var(--danger);
+  font: 400 30px/36px var(--font-family);
+}
+
+.saldo__descricao {
+  margin-top: 20px;
+  color: var(--gray-200);
+  font: var(--body-md);
+}
+
+.saldo__total-mes {
+  margin-top: 4px;
+  margin-bottom: 32px;
+  color: var(--gray-100);
+  font: var(--body-lg);
+}
+
+.acoes {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.acoes__botao {
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--white);
+  font: 600 16px/20px var(--font-family);
+  cursor: pointer;
+}
+
+.acoes__botao--despesa {
+  background-color: var(--danger);
+}
+
+.acoes__botao--receita {
+  background-color: var(--green-100);
+}
