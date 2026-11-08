@@ -26,9 +26,57 @@
 }
 
 .saldo__mes {
-  margin-bottom: 8px;
+  width: 80%;
+  padding-bottom: 8px;
+  margin: 0 auto 8px;
+  border-bottom: 1px solid var(--gray-400);
   color: var(--gray-200);
   font: var(--subheading);
+}
+
+.tela--direita .saldo__mes {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.historico__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 80%;
+  margin: 20px auto 0;
+}
+
+.historico__item--deposito {
+  color: var(--green-100);
+}
+
+.historico__item--carro {
+  color: var(--green-100);
+}
+
+.historico__icone {
+  width: 24px;
+  height: 24px;
+}
+
+.historico__descricao {
+  color: inherit;
+  font: var(--body-md);
+}
+
+.historico__descricao--despesa {
+  color: var(--danger);
+}
+
+.historico__valor {
+  margin-left: auto;
+  color: inherit;
+  font: var(--body-md);
+}
+
+.historico__valor--despesa {
+  color: var(--danger);
 }
 
 .saldo__valor {

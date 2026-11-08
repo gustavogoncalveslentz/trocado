@@ -16,7 +16,7 @@
   <main class="telas">
     <section class="tela tela--esquerda">
       <section class="saldo" aria-label="Saldo">
-        <p class="saldo__mes">Dezembro</p>
+        <p class="saldo__mes">Hoje</p>
         <p class="saldo__valor">R$ 0,00</p>
         <p class="saldo__valor-secundario">R$ 0,00</p>
         <p class="saldo__descricao">Saldo do mês</p>
@@ -27,7 +27,19 @@
         <button class="acoes__botao acoes__botao--receita" type="button">RECEITA</button>
       </div>
     </section>
-    <section class="tela tela--direita" aria-label="Tela à direita"></section>
+    <section class="tela tela--direita" aria-label="Histórico de gastos">
+      <p class="saldo__mes">Histórico de gastos</p>
+      <div class="historico__item historico__item--deposito">
+        <img class="historico__icone" src="assets/payment.svg" alt="">
+        <span class="historico__descricao">Depósito</span>
+        <span class="historico__valor">R$ 0,00</span>
+      </div>
+      <div class="historico__item historico__item--carro">
+        <img class="historico__icone" src="assets/car-despesa.svg" alt="">
+        <span class="historico__descricao historico__descricao--despesa">Carro</span>
+        <span class="historico__valor historico__valor--despesa">R$ 0,00</span>
+      </div>
+    </section>
   </main>
 </body>
 </html>
