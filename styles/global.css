@@ -31,3 +31,12 @@ body {
   padding-inline: 142px;
   padding-block: 48px 228px;
 }
+
+@media (min-width: 768px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-block: 48px;
+  }
+}

@@ -3,6 +3,54 @@
   gap: 20px;
 }
 
+@media (min-width: 768px) {
+  .telas {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .tela--esquerda {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .tela--esquerda .saldo {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .saldo__conteudo {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .saldo__conteudo > p {
+    transform: translateY(-16px);
+  }
+
+  .saldo__conteudo .acoes {
+    margin-bottom: 0;
+  }
+
+  .tela--direita {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .historico__lista {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+  }
+}
+
 .tela {
   flex: 1;
   background-color: var(--white);
@@ -69,14 +117,26 @@
   color: var(--danger);
 }
 
-.historico__valor {
+.historico__valor-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   margin-left: auto;
+}
+
+.historico__valor {
   color: inherit;
   font: var(--body-md);
 }
 
 .historico__valor--despesa {
   color: var(--danger);
+}
+
+.historico__icone--valor {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
 }
 
 .saldo__valor {

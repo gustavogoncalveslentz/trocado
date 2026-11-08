@@ -17,29 +17,40 @@
     <section class="tela tela--esquerda">
       <section class="saldo" aria-label="Saldo">
         <p class="saldo__mes">Hoje</p>
-        <p class="saldo__valor">R$ 0,00</p>
-        <p class="saldo__valor-secundario">R$ 0,00</p>
-        <p class="saldo__descricao">Saldo do mês</p>
-        <p class="saldo__total-mes">R$ 0,00</p>
+        <div class="saldo__conteudo">
+          <p class="saldo__valor">R$ 0,00</p>
+          <p class="saldo__valor-secundario">R$ 0,00</p>
+          <p class="saldo__descricao">Saldo de hoje</p>
+          <p class="saldo__total-mes">R$ 0,00</p>
+          <div class="acoes" aria-label="Ações do saldo">
+            <button class="acoes__botao acoes__botao--despesa" type="button">DESPESA</button>
+            <button class="acoes__botao acoes__botao--receita" type="button">RECEITA</button>
+          </div>
+        </div>
       </section>
-      <div class="acoes" aria-label="Ações do saldo">
-        <button class="acoes__botao acoes__botao--despesa" type="button">DESPESA</button>
-        <button class="acoes__botao acoes__botao--receita" type="button">RECEITA</button>
-      </div>
     </section>
     <section class="tela tela--direita" aria-label="Histórico de gastos">
       <p class="saldo__mes">Histórico de gastos</p>
-      <div class="historico__item historico__item--deposito">
-        <img class="historico__icone" src="assets/payment.svg" alt="">
-        <span class="historico__descricao">Depósito</span>
-        <span class="historico__valor">R$ 0,00</span>
-      </div>
-      <div class="historico__item historico__item--carro">
-        <img class="historico__icone" src="assets/car-despesa.svg" alt="">
-        <span class="historico__descricao historico__descricao--despesa">Carro</span>
-        <span class="historico__valor historico__valor--despesa">R$ 0,00</span>
+      <div class="historico__lista">
+        <div class="historico__item historico__item--deposito">
+          <img class="historico__icone" src="assets/payment.svg" alt="">
+          <span class="historico__descricao">Depósito</span>
+          <span class="historico__valor-wrap">
+            <span class="historico__valor">R$ 0,00</span>
+            <img class="historico__icone historico__icone--valor" src="assets/close.svg" alt="" aria-hidden="true">
+          </span>
+        </div>
+        <div class="historico__item historico__item--carro">
+          <img class="historico__icone" src="assets/despesa.svg" alt="">
+          <span class="historico__descricao historico__descricao--despesa">Carro</span>
+          <span class="historico__valor-wrap">
+            <span class="historico__valor historico__valor--despesa">R$ 0,00</span>
+            <img class="historico__icone historico__icone--valor" src="assets/close.svg" alt="" aria-hidden="true">
+          </span>
+        </div>
       </div>
     </section>
   </main>
+  <script src="scripts.js"></script>
 </body>
 </html>
