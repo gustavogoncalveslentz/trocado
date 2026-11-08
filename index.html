@@ -32,25 +32,29 @@
     <section class="tela tela--direita" aria-label="Histórico de gastos">
       <p class="saldo__mes">Histórico de gastos</p>
       <div class="historico__lista">
-        <div class="historico__item historico__item--deposito">
-          <img class="historico__icone" src="assets/payment.svg" alt="">
-          <span class="historico__descricao">Depósito</span>
-          <span class="historico__valor-wrap">
-            <span class="historico__valor">R$ 0,00</span>
-            <img class="historico__icone historico__icone--valor" src="assets/close.svg" alt="" aria-hidden="true">
-          </span>
-        </div>
-        <div class="historico__item historico__item--carro">
-          <img class="historico__icone" src="assets/despesa.svg" alt="">
-          <span class="historico__descricao historico__descricao--despesa">Carro</span>
-          <span class="historico__valor-wrap">
-            <span class="historico__valor historico__valor--despesa">R$ 0,00</span>
-            <img class="historico__icone historico__icone--valor" src="assets/close.svg" alt="" aria-hidden="true">
-          </span>
-        </div>
       </div>
     </section>
   </main>
+  <dialog class="despesa-modal" id="despesa-modal">
+    <button class="despesa-modal__fechar" id="fechar-despesa" type="button" aria-label="Fechar">
+      <img src="assets/close.svg" alt="">
+    </button>
+    <p class="despesa-modal__data" id="despesa-data"></p>
+    <form class="despesa-form" id="despesa-form">
+      <label class="despesa-form__campo">
+        Valor da despesa
+        <span class="despesa-form__valor">
+          <span aria-hidden="true">R$</span>
+          <input class="despesa-form__entrada" id="despesa-valor" name="valor" type="text" inputmode="numeric" required>
+        </span>
+      </label>
+      <label class="despesa-form__campo">
+        Nome da despesa
+        <input class="despesa-form__entrada" id="despesa-nome" name="nome" type="text" required>
+      </label>
+      <button class="acoes__botao acoes__botao--despesa" type="submit">Adicionar despesa</button>
+    </form>
+  </dialog>
   <script src="scripts.js"></script>
 </body>
 </html>

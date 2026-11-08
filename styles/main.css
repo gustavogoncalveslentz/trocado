@@ -58,6 +58,95 @@
   border-radius: 8px;
 }
 
+.despesa-modal {
+  position: fixed;
+  inset: 50% auto auto 50%;
+  width: min(480px, calc(100% - 32px));
+  padding: 24px;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--gray-300);
+  border-radius: 8px;
+  background-color: var(--white);
+}
+
+.despesa-modal__fechar {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.despesa-modal__fechar img {
+  width: 20px;
+  height: 20px;
+}
+
+.despesa-modal__data {
+  margin-bottom: 20px;
+  color: var(--gray-200);
+  font: var(--subheading);
+  text-align: center;
+}
+
+.despesa-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.despesa-form__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--gray-100);
+  font: var(--body-md);
+}
+
+.despesa-form__valor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 12px;
+  border: 1px solid var(--gray-300);
+  border-radius: 6px;
+  color: var(--gray-200);
+}
+
+.despesa-form__entrada {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-300);
+  border-radius: 6px;
+  color: var(--gray-100);
+  font: var(--body-md);
+}
+
+.despesa-form__valor .despesa-form__entrada {
+  border: 0;
+  border-radius: 0;
+}
+
+.despesa-form__entrada:focus {
+  outline: 2px solid var(--green-100);
+}
+
+.despesa-form__valor:focus-within {
+  outline: 2px solid var(--green-100);
+}
+
+.despesa-form .acoes__botao {
+  align-self: center;
+  margin: 8px 0 0;
+}
+
+.despesa-modal::backdrop {
+  background-color: rgb(31 37 35 / 50%);
+}
+
 .cabecalho {
   margin-bottom: 25px;
 }
