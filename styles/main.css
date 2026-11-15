@@ -228,6 +228,14 @@
   flex-shrink: 0;
 }
 
+.historico__remover {
+  display: flex;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
 .saldo__valor {
   color: var(--green-100);
   font: 700 40px/48px var(--font-family);
@@ -273,5 +281,13 @@
 }
 
 .acoes__botao--receita {
+  background-color: var(--green-100);
+}
+
+.acoes__botao--despesa-form {
+  background-color: var(--danger);
+}
+
+.acoes__botao--receita-form {
   background-color: var(--green-100);
 }

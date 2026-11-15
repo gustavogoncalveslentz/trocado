@@ -42,17 +42,17 @@
     <p class="despesa-modal__data" id="despesa-data"></p>
     <form class="despesa-form" id="despesa-form">
       <label class="despesa-form__campo">
-        Valor da despesa
+        <span id="despesa-rotulo-valor">Valor da despesa</span>
         <span class="despesa-form__valor">
           <span aria-hidden="true">R$</span>
           <input class="despesa-form__entrada" id="despesa-valor" name="valor" type="text" inputmode="numeric" required>
         </span>
       </label>
       <label class="despesa-form__campo">
-        Nome da despesa
+        <span id="despesa-rotulo-nome">Nome da despesa</span>
         <input class="despesa-form__entrada" id="despesa-nome" name="nome" type="text" required>
       </label>
-      <button class="acoes__botao acoes__botao--despesa" type="submit">Adicionar despesa</button>
+      <button class="acoes__botao acoes__botao--despesa" id="adicionar-despesa" type="submit">Adicionar despesa</button>
     </form>
   </dialog>
   <script src="scripts.js"></script>
