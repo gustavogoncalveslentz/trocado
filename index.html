@@ -12,7 +12,25 @@
 <body>
   <header class="cabecalho">
     <img class="cabecalho__logo" src="assets/trocado-logo.svg" alt="Trocado">
+    <div class="cabecalho__controles">
+      <input class="cabecalho__upload" id="foto-perfil-upload" type="file" accept="image/*" aria-label="Enviar foto de perfil">
+      <button class="cabecalho__perfil" id="foto-perfil-botao" type="button" aria-label="Enviar foto de perfil">
+        <img class="cabecalho__foto" id="foto-perfil" src="assets/user-image.png" alt="">
+      </button>
+      <button class="cabecalho__configuracoes" id="abrir-configuracoes" type="button" aria-label="Abrir configurações" aria-haspopup="dialog">
+        <img src="assets/gear.svg" alt="">
+      </button>
+    </div>
   </header>
+  <dialog class="configuracoes-menu" id="configuracoes-menu" aria-label="Configurações">
+    <button class="configuracoes-menu__fechar" id="fechar-configuracoes" type="button" aria-label="Fechar configurações">
+      <img src="assets/close.svg" alt="">
+    </button>
+    <button class="configuracoes-menu__opcao" id="abrir-meta" type="button">
+      <img src="assets/up.svg" alt="">
+      <span>Meta de dinheiro guardado</span>
+    </button>
+  </dialog>
   <main class="telas">
     <section class="tela tela--esquerda">
       <section class="saldo" aria-label="Saldo">
@@ -25,6 +43,7 @@
           <div class="acoes" aria-label="Ações do saldo">
             <button class="acoes__botao acoes__botao--despesa" type="button">DESPESA</button>
             <button class="acoes__botao acoes__botao--receita" type="button">RECEITA</button>
+            <button class="acoes__botao acoes__botao--guardar" id="abrir-guardar" type="button" hidden>GUARDAR DINHEIRO</button>
           </div>
         </div>
       </section>
@@ -35,6 +54,12 @@
       </div>
     </section>
   </main>
+  <section class="tela tela--dinheiro-guardado" id="painel-dinheiro-guardado" aria-label="Dinheiro guardado" hidden>
+    <h2 class="dinheiro-guardado__titulo">Dinheiro guardado</h2>
+    <p class="dinheiro-guardado__total" id="dinheiro-guardado-total">R$ 0,00</p>
+    <p class="dinheiro-guardado__meta" id="dinheiro-guardado-meta"></p>
+    <progress class="dinheiro-guardado__progresso" id="dinheiro-guardado-progresso" max="100" value="0" aria-label="Progresso da meta de dinheiro guardado"></progress>
+  </section>
   <dialog class="despesa-modal" id="despesa-modal">
     <button class="despesa-modal__fechar" id="fechar-despesa" type="button" aria-label="Fechar">
       <img src="assets/close.svg" alt="">
@@ -53,6 +78,22 @@
         <input class="despesa-form__entrada" id="despesa-nome" name="nome" type="text" required>
       </label>
       <button class="acoes__botao acoes__botao--despesa" id="adicionar-despesa" type="submit">Adicionar despesa</button>
+    </form>
+  </dialog>
+  <dialog class="meta-modal despesa-modal" id="meta-modal" aria-labelledby="meta-titulo">
+    <button class="despesa-modal__fechar" id="fechar-meta" type="button" aria-label="Fechar">
+      <img src="assets/close.svg" alt="">
+    </button>
+    <h2 class="meta-modal__titulo" id="meta-titulo">Meta de dinheiro guardado</h2>
+    <form class="despesa-form" id="meta-form">
+      <label class="despesa-form__campo">
+        <span>Valor que deseja atingir</span>
+        <span class="despesa-form__valor">
+          <span aria-hidden="true">R$</span>
+          <input class="despesa-form__entrada" id="meta-valor" name="meta" type="text" inputmode="numeric" required>
+        </span>
+      </label>
+      <button class="acoes__botao acoes__botao--receita" type="submit">Salvar meta</button>
     </form>
   </dialog>
   <script src="scripts.js"></script>
